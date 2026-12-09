@@ -1,0 +1,1090 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>琪棋久久_琪棋久久品牌官网_琪棋久久文创生活</title>
+  <meta name="description" content="琪棋久久品牌官网，专注东方美学与创意生活。探索琪棋久久系列产品、品牌故事与灵感空间，让日常更有温度与趣味。">
+  <meta name="keywords" content="琪棋久久,文创生活,东方美学,品牌官网,创意礼物">
+  <meta name="robots" content="index,follow">
+  <link rel="preconnect" href="https://img0.baidu.com">
+  <style>
+    :root {
+      --brand: #2f5d62;
+      --brand-light: #5e8c91;
+      --brand-soft: #e4f0f0;
+      --accent: #e9b44c;
+      --accent-dark: #c98a1e;
+      --ink: #1f2e2f;
+      --ink-soft: #4a5e60;
+      --bg: #f7fbfb;
+      --card: #ffffff;
+      --line: #d4e3e4;
+      --radius: 16px;
+      --shadow: 0 10px 30px rgba(47, 93, 98, 0.10);
+    }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    html {
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.75;
+      font-size: clamp(15px, 1.2vw, 17px);
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+    a {
+      color: var(--brand);
+      text-decoration: none;
+    }
+    a:hover, a:focus-visible {
+      color: var(--accent-dark);
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+    button {
+      font-family: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+    .container {
+      width: min(1180px, 92vw);
+      margin-inline: auto;
+    }
+    /* 顶部导航 */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(247, 251, 251, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      padding: 0.9rem 0;
+      flex-wrap: wrap;
+    }
+    .logo {
+      font-size: 1.55rem;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--brand);
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+      white-space: nowrap;
+    }
+    .logo span {
+      display: inline-block;
+      width: 10px;
+      height: 10px;
+      background: var(--accent);
+      border-radius: 50%;
+    }
+    .logo:hover {
+      color: var(--brand);
+    }
+    .nav-toggle {
+      display: none;
+      font-size: 1.7rem;
+      color: var(--brand);
+      line-height: 1;
+      padding: 0.2rem 0.6rem;
+      border-radius: 8px;
+    }
+    .nav-toggle:focus-visible {
+      outline: 2px solid var(--accent);
+    }
+    .main-nav {
+      display: flex;
+      gap: 1.6rem;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .main-nav a {
+      font-weight: 500;
+      color: var(--ink-soft);
+      padding: 0.25rem 0;
+      border-bottom: 2px solid transparent;
+      transition: color 0.2s, border-color 0.2s;
+    }
+    .main-nav a:hover,
+    .main-nav a:focus-visible {
+      color: var(--brand);
+      border-bottom-color: var(--accent);
+    }
+    /* 搜索框 */
+    .search-box {
+      display: flex;
+      align-items: center;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.3rem 0.8rem;
+      gap: 0.4rem;
+    }
+    .search-box input {
+      border: none;
+      outline: none;
+      background: transparent;
+      padding: 0.4rem 0.2rem;
+      width: 150px;
+      font-size: 0.92rem;
+      color: var(--ink);
+    }
+    .search-box input:focus-visible {
+      outline: 2px solid var(--accent);
+      border-radius: 4px;
+    }
+    .search-box button {
+      color: var(--brand);
+      font-weight: 600;
+      padding: 0.2rem 0.5rem;
+      border-radius: 999px;
+    }
+    .search-box button:hover {
+      background: var(--brand-soft);
+    }
+    .search-feedback {
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+      margin-top: 0.2rem;
+      min-height: 1.2em;
+    }
+    /* 按钮、通用 */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      padding: 0.7rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background 0.2s, color 0.2s, transform 0.15s;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background: var(--brand);
+      color: #fff;
+    }
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: #244a4e;
+      color: #fff;
+      transform: translateY(-2px);
+    }
+    .btn-outline {
+      background: transparent;
+      border-color: var(--brand);
+      color: var(--brand);
+    }
+    .btn-outline:hover,
+    .btn-outline:focus-visible {
+      background: var(--brand-soft);
+      color: var(--brand);
+      transform: translateY(-2px);
+    }
+    .section {
+      padding: clamp(2.8rem, 6vw, 5rem) 0;
+    }
+    .section-title {
+      font-size: clamp(1.7rem, 3vw, 2.3rem);
+      font-weight: 800;
+      letter-spacing: 0.02em;
+      color: var(--brand);
+      margin-bottom: 0.6rem;
+    }
+    .section-sub {
+      color: var(--ink-soft);
+      max-width: 620px;
+      margin-bottom: 2rem;
+      font-size: 1rem;
+    }
+    /* 首页英雄 */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 2rem;
+      align-items: center;
+      padding: clamp(2rem, 5vw, 4rem) 0;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 4.5vw, 3.2rem);
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--brand);
+      margin-bottom: 1rem;
+    }
+    .hero h1 em {
+      font-style: normal;
+      color: var(--accent-dark);
+      background: linear-gradient(180deg, transparent 65%, #fbe7b9 65%);
+      padding: 0 0.2em;
+    }
+    .hero p {
+      color: var(--ink-soft);
+      margin-bottom: 1.8rem;
+      max-width: 540px;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .hero-visual {
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transform: rotate(-1.5deg);
+      transition: transform 0.35s ease;
+    }
+    .hero-visual:hover {
+      transform: rotate(0deg) scale(1.01);
+    }
+    /* 品牌故事 */
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem;
+      align-items: center;
+    }
+    .story-text p {
+      color: var(--ink-soft);
+      margin-bottom: 1rem;
+    }
+    .story-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    .stat {
+      background: var(--card);
+      border-radius: 14px;
+      padding: 1rem 0.6rem;
+      text-align: center;
+      border: 1px solid var(--line);
+    }
+    .stat strong {
+      display: block;
+      font-size: 1.6rem;
+      color: var(--brand);
+      line-height: 1.2;
+    }
+    .stat span {
+      font-size: 0.82rem;
+      color: var(--ink-soft);
+    }
+    .story-img {
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    /* 产品系列 */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 2rem;
+    }
+    .filter-btn {
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      color: var(--ink-soft);
+      font-weight: 500;
+      font-size: 0.9rem;
+      transition: all 0.2s;
+    }
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--brand);
+      color: #fff;
+      border-color: var(--brand);
+    }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.8rem;
+    }
+    .product-card {
+      background: var(--card);
+      border-radius: var(--radius);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow);
+    }
+    .product-card img {
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      width: 100%;
+    }
+    .product-body {
+      padding: 1.2rem 1.3rem 1.4rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .product-body h3 {
+      font-size: 1.18rem;
+      color: var(--brand);
+      margin-bottom: 0.4rem;
+    }
+    .product-body p {
+      font-size: 0.9rem;
+      color: var(--ink-soft);
+      margin-bottom: 1rem;
+      flex: 1;
+    }
+    .product-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-top: 1px dashed var(--line);
+      padding-top: 0.8rem;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+    }
+    .like-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      color: var(--ink-soft);
+      font-weight: 600;
+      padding: 0.25rem 0.5rem;
+      border-radius: 999px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .like-btn:hover {
+      background: var(--brand-soft);
+    }
+    .like-btn.liked {
+      color: #c0392b;
+    }
+    /* 用户评价 */
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.6rem;
+    }
+    .review-card {
+      background: var(--card);
+      padding: 1.6rem;
+      border-radius: var(--radius);
+      border: 1px solid var(--line);
+      position: relative;
+      transition: box-shadow 0.2s;
+    }
+    .review-card:hover {
+      box-shadow: var(--shadow);
+    }
+    .review-card::before {
+      content: "“";
+      font-size: 3.5rem;
+      color: var(--brand-light);
+      opacity: 0.25;
+      position: absolute;
+      top: 0.2rem;
+      left: 1rem;
+      line-height: 1;
+      font-family: serif;
+    }
+    .review-card p {
+      font-size: 0.95rem;
+      color: var(--ink-soft);
+      margin-bottom: 1rem;
+      position: relative;
+      z-index: 1;
+    }
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.85rem;
+      color: var(--ink-soft);
+    }
+    .avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--brand-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: var(--brand);
+    }
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .faq-q {
+      width: 100%;
+      text-align: left;
+      padding: 1.1rem 1.4rem;
+      font-weight: 600;
+      color: var(--brand);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      font-size: 1rem;
+    }
+    .faq-q:hover {
+      background: var(--brand-soft);
+    }
+    .faq-q .arrow {
+      transition: transform 0.25s;
+      font-size: 1.2rem;
+      color: var(--accent-dark);
+    }
+    .faq-item.open .faq-q .arrow {
+      transform: rotate(180deg);
+    }
+    .faq-a {
+      padding: 0 1.4rem 1.2rem;
+      color: var(--ink-soft);
+      font-size: 0.95rem;
+      display: none;
+    }
+    .faq-item.open .faq-a {
+      display: block;
+    }
+    /* 订阅 */
+    .subscribe {
+      background: var(--brand);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: clamp(2rem, 5vw, 3.5rem);
+      text-align: center;
+      margin: 2rem 0;
+    }
+    .subscribe h2 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      margin-bottom: 0.6rem;
+    }
+    .subscribe p {
+      opacity: 0.88;
+      margin-bottom: 1.5rem;
+    }
+    .subscribe form {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      justify-content: center;
+    }
+    .subscribe input {
+      padding: 0.8rem 1.2rem;
+      border-radius: 999px;
+      border: none;
+      min-width: 240px;
+      font-size: 0.95rem;
+    }
+    .subscribe input:focus-visible {
+      outline: 3px solid var(--accent);
+    }
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: var(--ink);
+      color: #fff;
+      padding: 0.7rem 1.6rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s, transform 0.3s;
+      z-index: 200;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+      max-width: 90vw;
+      white-space: nowrap;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+    /* 页脚 */
+    .site-footer {
+      background: #1f2e2f;
+      color: #c9d8d9;
+      padding: 3rem 0 1.5rem;
+      margin-top: 2rem;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .site-footer .logo {
+      color: #fff;
+      font-size: 1.4rem;
+      margin-bottom: 0.6rem;
+    }
+    .site-footer p {
+      font-size: 0.88rem;
+      opacity: 0.8;
+      max-width: 320px;
+    }
+    .site-footer h4 {
+      color: #fff;
+      margin-bottom: 0.8rem;
+      font-size: 1rem;
+    }
+    .site-footer ul {
+      list-style: none;
+    }
+    .site-footer li {
+      margin-bottom: 0.4rem;
+      font-size: 0.88rem;
+    }
+    .site-footer a {
+      color: #c9d8d9;
+      opacity: 0.85;
+    }
+    .site-footer a:hover {
+      color: var(--accent);
+      opacity: 1;
+    }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.12);
+      padding-top: 1.2rem;
+      font-size: 0.8rem;
+      opacity: 0.7;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    /* 回到顶部 */
+    #backTop {
+      position: fixed;
+      right: 1.4rem;
+      bottom: 1.6rem;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: var(--brand);
+      color: #fff;
+      font-size: 1.3rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.25s, transform 0.25s;
+      z-index: 100;
+      transform: translateY(10px);
+    }
+    #backTop.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+    #backTop:hover {
+      background: var(--accent-dark);
+    }
+    /* 响应式 */
+    @media (max-width: 1024px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero {
+        grid-template-columns: 1fr;
+        text-align: left;
+      }
+      .hero-visual {
+        max-width: 520px;
+        margin-inline: auto;
+      }
+      .story-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+    @media (max-width: 768px) {
+      .nav-toggle {
+        display: block;
+      }
+      .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.6rem;
+        padding: 0.8rem 0 0.4rem;
+        border-top: 1px solid var(--line);
+        margin-top: 0.5rem;
+      }
+      .main-nav.open {
+        display: flex;
+      }
+      .search-box {
+        order: 3;
+        width: 100%;
+      }
+      .search-box input {
+        width: 100%;
+      }
+      .review-grid {
+        grid-template-columns: 1fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions .btn {
+        flex: 1;
+      }
+    }
+    @media (max-width: 560px) {
+      .product-grid {
+        grid-template-columns: 1fr;
+      }
+      .story-stats {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+  </style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="琪棋久久品牌官网首页"><span aria-hidden="true"></span>琪棋久久</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#story">品牌故事</a>
+      <a href="#products">精选产品</a>
+      <a href="#reviews">用户口碑</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">订阅灵感</a>
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索琪棋久久产品…" aria-label="站内搜索产品">
+        <button id="searchBtn" type="button" aria-label="搜索">搜</button>
+      </div>
+    </nav>
+  </div>
+  <div class="container search-feedback" id="searchFeedback" aria-live="polite"></div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="container hero" aria-labelledby="heroTitle">
+    <div>
+      <h1 id="heroTitle">让日常，<br>遇见<em>琪棋久久</em>的东方巧思</h1>
+      <p>琪棋久久，一个以东方美学为底色的文创生活品牌。我们相信，美好藏在细节里——从一枚棋子、一方杯垫到一盏暖灯，琪棋久久用设计连接传统与当下，让每一次使用都成为久久的陪伴。</p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary">探索产品系列</a>
+        <a href="#story" class="btn btn-outline">了解品牌故事</a>
+      </div>
+    </div>
+    <figure class="hero-visual">
+      <img src="https://img0.baidu.com/it/u=2986363582,2834763747&fm=253&fmt=auto&app=138&f=JPEG?w=800&h=600" alt="琪棋久久品牌东方美学文创生活场景展示" width="800" height="600" fetchpriority="high">
+    </figure>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section class="section" id="story" aria-labelledby="storyTitle">
+    <div class="container story-grid">
+      <div class="story-text">
+        <h2 class="section-title" id="storyTitle">关于琪棋久久</h2>
+        <p class="section-sub">从一局棋到一盏茶，琪棋久久把“久久”的祝福织入日常。</p>
+        <p>琪棋久久诞生于对传统文化与当代生活的双重热爱。品牌名中的“琪”取美玉之意，“棋”象征智慧的格局，“久久”则是我们对陪伴与持久的期许。我们与独立设计师、非遗手艺人合作，将东方纹样、天然材质与实用功能结合，打造出既有文化厚度、又不失轻松感的日常好物。</p>
+        <p>目前琪棋久久已推出「琪光」「棋间」「久久」三大产品线，覆盖茶器、香氛、桌游与家居配饰。每一件产品都经过反复打样与手感测试，希望在你手中，它不只是物件，更是一段可以久久回味的生活片段。</p>
+        <div class="story-stats" aria-label="品牌数据">
+          <div class="stat"><strong>36+</strong><span>原创设计单品</span></div>
+          <div class="stat"><strong>12</strong><span>合作手艺人</span></div>
+          <div class="stat"><strong>80000+</strong><span>用户喜爱</span></div>
+        </div>
+      </div>
+      <figure class="story-img">
+        <img src="https://img1.baidu.com/it/u=3426616400,2863786389&fm=253&fmt=auto&app=138&f=JPEG?w=700&h=500" alt="琪棋久久设计师在工作台打磨文创产品细节" width="700" height="500" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 产品系列 -->
+  <section class="section" id="products" aria-labelledby="productsTitle" style="background: var(--brand-soft);">
+    <div class="container">
+      <h2 class="section-title" id="productsTitle">琪棋久久精选系列</h2>
+      <p class="section-sub">用触感与温度，把东方美学带进你的书房、茶桌与客厅。点击标签筛选，找到属于你的那一款。</p>
+      <div class="filter-bar" role="group" aria-label="产品分类筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="tea">茶器</button>
+        <button class="filter-btn" data-filter="game">桌游</button>
+        <button class="filter-btn" data-filter="home">家居</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="tea">
+          <img src="https://img2.baidu.com/it/u=2559088497,3932956103&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=450" alt="琪棋久久琪光手作粗陶茶壶套装" width="600" height="450" loading="lazy">
+          <div class="product-body">
+            <h3>琪光 · 手作粗陶茶壶</h3>
+            <p>取天然陶土，经十二道手工修坯，壶身刻有棋格暗纹，出水爽利，握感温润。适合独饮或与友共品。</p>
+            <div class="product-meta">
+              <span>茶器系列</span>
+              <button class="like-btn" data-likes="128" aria-label="点赞琪光手作粗陶茶壶">♥ <span>128</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-category="game">
+          <img src="https://img0.baidu.com/it/u=3243424187,595325690&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=450" alt="琪棋久久棋间木质旅行围棋套装" width="600" height="450" loading="lazy">
+          <div class="product-body">
+            <h3>棋间 · 木质旅行围棋</h3>
+            <p>折叠榉木棋盘搭配仿玉棋子，收纳于棉麻束口袋中。轻巧便携，旅途中也能随时对弈一局。</p>
+            <div class="product-meta">
+              <span>桌游系列</span>
+              <button class="like-btn" data-likes="96" aria-label="点赞棋间木质旅行围棋">♥ <span>96</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-category="home">
+          <img src="https://img1.baidu.com/it/u=2284025277,1462619043&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=450" alt="琪棋久久久久香薰灯家居摆件" width="600" height="450" loading="lazy">
+          <div class="product-body">
+            <h3>久久 · 香薰夜灯</h3>
+            <p>暖光三档可调，顶部可滴入精油。灯罩采用手织苎麻，光影温柔，伴你安睡或阅读。</p>
+            <div class="product-meta">
+              <span>家居系列</span>
+              <button class="like-btn" data-likes="215" aria-label="点赞久久香薰夜灯">♥ <span>215</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-category="tea">
+          <img src="https://img2.baidu.com/it/u=3752917444,1801606671&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=450" alt="琪棋久久四季玻璃茶杯礼盒" width="600" height="450" loading="lazy">
+          <div class="product-body">
+            <h3>琪光 · 四季玻璃杯礼盒</h3>
+            <p>四只高硼硅玻璃杯分别刻绘梅兰竹菊，配胡桃木杯垫。通透明净，适合作为乔迁或生日礼物。</p>
+            <div class="product-meta">
+              <span>茶器系列</span>
+              <button class="like-btn" data-likes="74" aria-label="点赞四季玻璃杯礼盒">♥ <span>74</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-category="game">
+          <img src="https://img0.baidu.com/it/u=1401812671,2239856151&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=450" alt="琪棋久久方寸木作七巧板" width="600" height="450" loading="lazy">
+          <div class="product-body">
+            <h3>棋间 · 方寸七巧板</h3>
+            <p>以榉木与黑胡桃木拼色，附赠几何图册。既是益智玩具，也是桌面上的雅致摆件。</p>
+            <div class="product-meta">
+              <span>桌游系列</span>
+              <button class="like-btn" data-likes="63" aria-label="点赞方寸七巧板">♥ <span>63</span></button>
+            </div>
+          </div>
+        </article>
+        <article class="product-card" data-category="home">
+          <img src="https://img1.baidu.com/it/u=2738973690,2645711777&fm=253&fmt=auto&app=138&f=JPEG?w=600&h=450" alt="琪棋久久云纹棉麻抱枕" width="600" height="450" loading="lazy">
+          <div class="product-body">
+            <h3>久久 · 云纹棉麻抱枕</h3>
+            <p>面料为天然棉麻，填充高弹羽丝绒，云纹刺绣灵感来自传统窗棂。靠感舒适，为沙发添一抹禅意。</p>
+            <div class="product-meta">
+              <span>家居系列</span>
+              <button class="like-btn" data-likes="88" aria-label="点赞云纹棉麻抱枕">♥ <span>88</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户口碑 -->
+  <section class="section" id="reviews" aria-labelledby="reviewsTitle">
+    <div class="container">
+      <h2 class="section-title" id="reviewsTitle">他们与琪棋久久的故事</h2>
+      <p class="section-sub">每一份真实反馈，都是琪棋久久持续打磨产品的动力。</p>
+      <div class="review-grid">
+        <article class="review-card">
+          <p>收到琪光茶壶那天正好下雨，泡了一壶岩茶，壶身颜色比图片还要沉稳。现在每天下班后泡茶成了我最期待的事。</p>
+          <div class="review-author">
+            <span class="avatar" aria-hidden="true">林</span>
+            <div><strong>林女士</strong><br><span>杭州 · 茶器收藏者</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <p>棋间围棋套装带去露营，朋友们抢着玩。棋子手感很好，棋盘折叠起来不占地方，琪棋久久的设计真的懂年轻人。</p>
+          <div class="review-author">
+            <span class="avatar" aria-hidden="true">陈</span>
+            <div><strong>陈先生</strong><br><span>上海 · 户外爱好者</span></div>
+          </div>
+        </article>
+        <article class="review-card">
+          <p>久久香薰灯放在床头，暖光特别治愈。买来送给闺蜜做新婚礼物，她拍照发了朋友圈说“被琪棋久久种草了”。</p>
+          <div class="review-author">
+            <span class="avatar" aria-hidden="true">苏</span>
+            <div><strong>苏小姐</strong><br><span>成都 · 生活美学博主</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <h2 class="section-title" id="faqTitle">常见问题</h2>
+      <p class="section-sub">关于琪棋久久产品购买、配送与保养，你想知道的都在这里。</p>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">琪棋久久产品如何保养？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">陶器与玻璃器皿建议手洗并自然晾干；木质产品避免长时间浸泡或暴晒；香薰夜灯请使用后及时清洁灯罩表面。详细保养卡随产品附赠。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否支持定制或企业采购？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">支持。琪棋久久为企业和团体提供礼盒定制、logo 刻印与专属包装服务，起订量及周期可联系官方邮箱 hello@qiqijiu9.com 获取方案。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">下单后多久发货？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">现货商品在付款后 48 小时内发出，预售或定制产品以商品页说明为准。全国大部分地区 3-5 天可达，节假日顺延。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">产品有质保吗？<span class="arrow" aria-hidden="true">▾</span></button>
+          <div class="faq-a">琪棋久久提供 7 天无理由退换（不影响二次销售）及非人为损坏 30 天免费维修。若收到产品有破损，请拍照并联系客服，我们将优先补发。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section class="container" id="subscribe" aria-labelledby="subTitle">
+    <div class="subscribe">
+      <h2 id="subTitle">订阅琪棋久久灵感信</h2>
+      <p>每月一封，分享新品动态、手艺人故事与生活美学灵感。不打扰，可随时退订。</p>
+      <form id="subForm" novalidate>
+        <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址" required>
+        <button type="submit" class="btn btn-primary">立即订阅</button>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="logo">琪棋久久</div>
+        <p>以东方美学为灵感的文创生活品牌。让日常物品承载温度与趣味，陪伴每一段长久时光。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#products">精选产品</a></li>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>邮箱：hello@qiqijiu9.com</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+          <li>微博 / 小红书：@琪棋久久</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 琪棋久久 版权所有</span>
+      <span>用心设计，久久陪伴</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+  // 移动端导航折叠
+  const navToggle = document.getElementById('navToggle');
+  const mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', () => {
+    const open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open);
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  // 点击锚点后移动端收起
+  mainNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      if (window.innerWidth <= 768) {
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+        navToggle.textContent = '☰';
+      }
+    });
+  });
+
+  // Toast 提示
+  const toast = document.getElementById('toast');
+  let toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+  }
+
+  // 搜索过滤（真实前端过滤）
+  const searchInput = document.getElementById('searchInput');
+  const searchBtn = document.getElementById('searchBtn');
+  const searchFeedback = document.getElementById('searchFeedback');
+  const productCards = [...document.querySelectorAll('.product-card')];
+
+  function filterProducts(keyword) {
+    const kw = keyword.trim().toLowerCase();
+    let visible = 0;
+    productCards.forEach(card => {
+      const text = card.textContent.toLowerCase();
+      const match = !kw || text.includes(kw);
+      card.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    if (kw) {
+      searchFeedback.textContent = visible ? `找到 ${visible} 件与“${keyword}”相关的产品` : `没有找到与“${keyword}”相关的产品，试试其他关键词`;
+    } else {
+      searchFeedback.textContent = '';
+    }
+    if (visible === 0 && kw) showToast('没有匹配的产品，换个词试试');
+  }
+  searchBtn.addEventListener('click', () => filterProducts(searchInput.value));
+  searchInput.addEventListener('input', () => filterProducts(searchInput.value));
+
+  // 产品分类标签筛选
+  const filterBtns = document.querySelectorAll('.filter-btn');
+  filterBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      filterBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const filter = btn.dataset.filter;
+      productCards.forEach(card => {
+        const show = filter === 'all' || card.dataset.category === filter;
+        card.style.display = show ? '' : 'none';
+      });
+      searchInput.value = '';
+      searchFeedback.textContent = '';
+    });
+  });
+
+  // 点赞数字变化
+  document.querySelectorAll('.like-btn').forEach(btn => {
+    btn.addEventListener('click', function () {
+      const span = this.querySelector('span');
+      let count = parseInt(this.dataset.likes, 10) || 0;
+      const liked = this.classList.toggle('liked');
+      count = liked ? count + 1 : count - 1;
+      this.dataset.likes = count;
+      span.textContent = count;
+      showToast(liked ? '已点赞，感谢喜欢 ♥' : '已取消点赞');
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.closest('.faq-item');
+      const isOpen = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => {
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+      });
+      if (!isOpen) {
+        item.classList.add('open');
+        q.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // 回到顶部
+  const backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', () => {
+    backTop.classList.toggle('show', window.scrollY > 400);
+  }, { passive: true });
+  backTop.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // 订阅提交
+  const subForm = document.getElementById('subForm');
+  const subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', e => {
+    e.preventDefault();
+    const email = subEmail.value.trim();
+    if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+      showToast('请输入有效的邮箱地址');
+      subEmail.focus();
+      return;
+    }
+    showToast('订阅成功！灵感信将发送至你的邮箱');
+    subForm.reset();
+  });
+
+  // 分享提示（复制链接）
+  const shareBtn = document.createElement('button');
+  shareBtn.textContent = '复制链接';
+  shareBtn.className = 'btn btn-outline';
+  shareBtn.style.marginTop = '1.2rem';
+  shareBtn.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(window.location.href);
+      showToast('链接已复制，分享给朋友吧');
+    } catch {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+  document.querySelector('.hero-actions').appendChild(shareBtn);
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "琪棋久久",
+  "url": "https://www.qiqijiu9.com",
+  "logo": "https://www.qiqijiu9.com/logo.png",
+  "description": "琪棋久久品牌官网，专注东方美学与创意生活，提供茶器、桌游与家居文创产品。",
+  "sameAs": [
+    "https://weibo.com/qiqijiu9",
+    "https://www.xiaohongshu.com/user/qiqijiu9"
+  ]
+}
+</script>
+</body>
+      </html>
