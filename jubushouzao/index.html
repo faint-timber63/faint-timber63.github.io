@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨卜扌喿辶畐_巨卜扌喿辶畐品牌故事_巨卜扌喿辶畐官网资讯</title>
+<meta name="description" content="巨卜扌喿辶畐品牌官方网站，呈现巨卜扌喿辶畐的起源理念、产品系列、人物故事与最新资讯，了解巨卜扌喿辶畐的生活方式表达。">
+<meta name="keywords" content="巨卜扌喿辶畐,巨卜扌喿辶畐品牌,巨卜扌喿辶畐资讯">
+<meta name="theme-color" content="#23405c">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#23405c;
+    --brand-light:#3c6a8f;
+    --accent:#c98b3a;
+    --accent-soft:#f3e2c8;
+    --ink:#1c2733;
+    --muted:#5c6b7a;
+    --bg:#f7f9fb;
+    --card:#ffffff;
+    --line:#dbe4ec;
+    --radius:14px;
+    --shadow:0 8px 26px rgba(28,39,51,.09);
+    --shadow-hover:0 16px 38px rgba(28,39,51,.16);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.8;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-light);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+  section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+  h1,h2,h3{line-height:1.35;color:var(--brand);letter-spacing:.5px}
+  h1{font-size:clamp(1.6rem,4vw,2.6rem);margin:0 0 .6rem}
+  h2{font-size:clamp(1.3rem,2.6vw,1.9rem);margin:0 0 1rem;position:relative;padding-bottom:.55rem}
+  h2::after{content:"";position:absolute;left:0;bottom:0;width:56px;height:3px;background:var(--accent);border-radius:2px}
+  h3{font-size:1.1rem;margin:1.2rem 0 .5rem}
+  p{margin:.6rem 0}
+  .muted{color:var(--muted)}
+  .lead{font-size:1.03rem;color:#3a4a5a;max-width:56rem}
+
+  /* 顶部导航 */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(35,64,92,.97);
+    backdrop-filter:blur(8px);
+    box-shadow:0 2px 14px rgba(20,30,45,.18);
+  }
+  .nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    color:#fff;font-weight:700;font-size:1.16rem;letter-spacing:1px;white-space:nowrap;
+  }
+  .logo:hover,.logo:focus{color:var(--accent-soft);text-decoration:none}
+  .logo-mark{
+    width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--accent),#e5b26d);
+    color:#212a33;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+  }
+  nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;align-items:center;flex-wrap:wrap}
+  nav a{
+    color:#dde7f0;padding:.42rem .72rem;border-radius:8px;font-size:.94rem;display:inline-block;
+    transition:background .2s,color .2s;
+  }
+  nav a:hover,nav a:focus{background:rgba(255,255,255,.13);color:#fff;text-decoration:none}
+  nav a.active{background:var(--accent);color:#20293a;font-weight:600}
+  .nav-toggle{
+    display:none;background:transparent;border:1px solid rgba(255,255,255,.45);
+    color:#fff;border-radius:8px;padding:.42rem .7rem;font-size:1rem;cursor:pointer;
+  }
+
+  /* 首屏 */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:linear-gradient(120deg,#1b3348 0%,#23405c 45%,#356184 100%);
+    padding:clamp(2.8rem,7vw,5.4rem) 0 clamp(2.6rem,6vw,4.6rem);
+  }
+  .hero::after{
+    content:"";position:absolute;right:-12%;top:-30%;width:52vw;height:52vw;border-radius:50%;
+    background:radial-gradient(circle at 40% 40%,rgba(201,139,58,.35),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+  .hero h1{color:#fff}
+  .hero p{color:#cfdcea;max-width:34rem}
+  .hero-tag{
+    display:inline-block;background:rgba(201,139,58,.2);border:1px solid rgba(229,178,109,.6);
+    color:#f3d7ae;font-size:.82rem;letter-spacing:2px;padding:.24rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.5rem}
+  .btn{
+    display:inline-block;padding:.68rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:600;
+    cursor:pointer;border:1px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--accent);color:#1d2735}
+  .btn-primary:hover,.btn-primary:focus{background:#e0a356;color:#1d2735;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,139,58,.36)}
+  .btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+  .btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff;text-decoration:none}
+  .hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 22px 48px rgba(8,16,26,.42);border:1px solid rgba(255,255,255,.16)}
+  .hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.18)}
+  .hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent-soft)}
+  .hero-stats div span{font-size:.84rem;color:#b9cbdb}
+
+  /* 通用卡片 */
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.35rem;box-shadow:var(--shadow);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c3d3e2}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+  .card-icon{
+    width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+    background:var(--accent-soft);color:#8a5a15;font-weight:700;font-size:1.05rem;margin-bottom:.7rem;
+  }
+
+  /* 搜索与筛选 */
+  .filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin:1.2rem 0 1.6rem}
+  .search-box{
+    display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:.42rem .45rem .42rem 1rem;flex:1 1 260px;max-width:420px;
+    box-shadow:0 3px 12px rgba(28,39,51,.05);
+  }
+  .search-box input{border:0;outline:none;flex:1;font-size:.95rem;background:transparent;color:var(--ink);padding:.25rem 0}
+  .search-box button{
+    border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.44rem 1rem;
+    font-size:.88rem;cursor:pointer;transition:background .2s;
+  }
+  .search-box button:hover,.search-box button:focus{background:var(--brand-light)}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+    padding:.35rem 1rem;font-size:.86rem;cursor:pointer;transition:all .2s;
+  }
+  .chip:hover{border-color:var(--brand-light);color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+  .result-hint{font-size:.88rem;color:var(--muted);margin:.2rem 0 1rem}
+  .empty-tip{display:none;padding:1.4rem;text-align:center;border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted)}
+
+  /* 产品/内容卡片 */
+  .item-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+  .item-card .thumb{position:relative;overflow:hidden;background:#e8eef4}
+  .item-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+  .item-card:hover .thumb img{transform:scale(1.05)}
+  .badge{
+    position:absolute;left:.8rem;top:.8rem;background:rgba(35,64,92,.9);color:#fff;
+    font-size:.74rem;padding:.18rem .6rem;border-radius:999px;letter-spacing:1px;
+  }
+  .item-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+  .item-body h3{margin:0}
+  .meta{font-size:.8rem;color:var(--muted);display:flex;gap:.9rem;flex-wrap:wrap}
+  .item-actions{display:flex;gap:.5rem;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+  .act{
+    border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+    padding:.28rem .7rem;font-size:.82rem;cursor:pointer;display:inline-flex;align-items:center;gap:.35rem;
+    transition:all .2s;
+  }
+  .act:hover{border-color:var(--accent);color:#8a5a15}
+  .act.liked{background:#fdecec;border-color:#e2938f;color:#b8413a}
+  .act.saved{background:#eef4fa;border-color:var(--brand-light);color:var(--brand)}
+  .act.done{background:#eef6ee;border-color:#8fbf92;color:#2f6b36}
+
+  /* 时间线 */
+  .timeline{list-style:none;margin:1.4rem 0 0;padding:0;position:relative}
+  .timeline::before{content:"";position:absolute;left:14px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--brand-light),var(--accent-soft))}
+  .timeline li{position:relative;padding:0 0 1.5rem 2.6rem}
+  .timeline li::before{
+    content:"";position:absolute;left:7px;top:.5rem;width:16px;height:16px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand-light);
+  }
+  .timeline li:nth-child(even)::before{border-color:var(--accent)}
+  .timeline time{font-size:.82rem;color:var(--accent);font-weight:700;letter-spacing:1px}
+
+  /* 人物 */
+  .people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+  .person-card{text-align:center}
+  .person-card img{width:96px;height:96px;border-radius:50%;object-fit:cover;margin:0 auto .7rem;border:3px solid var(--accent-soft)}
+  .person-card .role{font-size:.82rem;color:var(--accent);letter-spacing:1px}
+
+  /* FAQ */
+  .faq-list{display:flex;flex-direction:column;gap:.7rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+    padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--brand);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{background:#f2f6fa}
+  .faq-q .ind{transition:transform .25s;color:var(--accent);font-size:1.1rem;flex:0 0 auto}
+  .faq-item.open .faq-q .ind{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+  .faq-a p{margin:.2rem 0 1rem;color:#3f4f5e;font-size:.94rem}
+
+  /* 订阅/评论 */
+  .comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow)}
+  .comment-box textarea{
+    width:100%;min-height:96px;resize:vertical;border:1px solid var(--line);border-radius:10px;
+    padding:.7rem .9rem;font-family:inherit;font-size:.94rem;color:var(--ink);background:#fbfdff;
+  }
+  .comment-box textarea:focus{outline:2px solid var(--brand-light);border-color:transparent}
+  .comment-row{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:.7rem;flex-wrap:wrap}
+  .comment-list{list-style:none;margin:1rem 0 0;padding:0;display:flex;flex-direction:column;gap:.7rem}
+  .comment-list li{background:#f4f8fc;border-left:3px solid var(--brand-light);border-radius:8px;padding:.6rem .9rem;font-size:.92rem}
+  .comment-list li span{display:block;font-size:.76rem;color:var(--muted);margin-top:.15rem}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,120%);
+    background:var(--ink);color:#fff;padding:.65rem 1.4rem;border-radius:999px;
+    font-size:.9rem;box-shadow:0 10px 30px rgba(0,0,0,.28);z-index:99;opacity:0;
+    transition:transform .3s,opacity .3s;pointer-events:none;max-width:90vw;text-align:center;
+  }
+  .toast.show{transform:translate(-50%,0);opacity:1}
+
+  /* 弹窗 */
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(16,26,38,.55);display:none;place-items:center;
+    z-index:100;padding:1.2rem;backdrop-filter:blur(3px);
+  }
+  .modal-mask.show{display:grid}
+  .modal{
+    background:#fff;border-radius:16px;width:min(520px,100%);padding:1.6rem 1.5rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);position:relative;
+  }
+  .modal h3{margin-top:0}
+  .modal .close{
+    position:absolute;right:.9rem;top:.7rem;border:0;background:transparent;font-size:1.4rem;
+    color:var(--muted);cursor:pointer;line-height:1;padding:.2rem .4rem;border-radius:6px;
+  }
+  .modal .close:hover{background:#eef2f6;color:var(--ink)}
+  .modal p{font-size:.94rem;color:#3f4f5e}
+  .modal textarea{
+    width:100%;min-height:80px;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;
+    font-family:inherit;font-size:.92rem;resize:vertical;
+  }
+  .modal-actions{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+  /* 回到顶部 */
+  #backTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 8px 20px rgba(28,39,51,.3);opacity:0;visibility:hidden;transition:all .25s;z-index:60;
+  }
+  #backTop.show{opacity:1;visibility:visible}
+  #backTop:hover{background:var(--accent);color:#1d2735;transform:translateY(-3px)}
+
+  /* 页脚 */
+  footer.site{background:#1b2c3d;color:#b7c6d5;padding:2.6rem 0 1.4rem;font-size:.9rem}
+  footer.site h3{color:#fff;font-size:1rem;margin-top:0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+  .foot-grid a{color:#b7c6d5;display:inline-block;padding:.16rem 0}
+  .foot-grid a:hover{color:var(--accent-soft)}
+  .foot-bottom{
+    margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa3b6;
+  }
+
+  /* 响应式 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr}
+    .hero-figure{order:-1}
+    .grid-3{grid-template-columns:repeat(2,1fr)}
+    .people{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:15px}
+    .nav-toggle{display:inline-block}
+    nav{display:none;width:100%}
+    nav.open{display:block}
+    .nav-bar{flex-wrap:wrap;padding:.6rem 0}
+    nav ul{flex-direction:column;align-items:stretch;padding:.5rem 0 .7rem;gap:.15rem}
+    nav a{display:block;padding:.6rem .8rem;font-size:.95rem}
+    .grid-3,.grid-2,.people{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+    .hero-stats div strong{font-size:1.25rem}
+    .foot-grid{grid-template-columns:1fr}
+    .filter-bar{flex-direction:column;align-items:stretch}
+    .search-box{max-width:none}
+    #backTop{right:.9rem;bottom:1rem;width:42px;height:42px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="巨卜扌喿辶畐 首页">
+      <span class="logo-mark" aria-hidden="true">巨</span>
+      <span>巨卜扌喿辶畐</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#origin">品牌起源</a></li>
+        <li><a href="#series">系列精选</a></li>
+        <li><a href="#people">人物故事</a></li>
+        <li><a href="#news">动态资讯</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="hero-tag">巨卜扌喿辶畐 · 品牌官方</span>
+        <h1 id="heroTitle">巨卜扌喿辶畐：把日常的微小选择，做成可持续的生活表达</h1>
+        <p>巨卜扌喿辶畐不是一件被快速消费的符号，而是一套关于节奏、触感与长期主义的生活方法。我们以十年为尺度打磨材料、工艺与合作方式，让每一次使用都成为与自我对话的从容时刻。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#series">浏览系列精选</a>
+          <a class="btn btn-ghost" href="#origin">了解品牌起源</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2014</strong><span>巨卜扌喿辶畐品牌创立</span></div>
+          <div><strong>36</strong><span>合作工坊与设计师</span></div>
+          <div><strong>12 万+</strong><span>长期使用者社群</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1100&q=70" alt="巨卜扌喿辶畐品牌工作室内的木质长桌与自然采光空间" width="1100" height="825" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌起源 -->
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="wrap">
+      <h2 id="originTitle">品牌起源：从一间旧工坊开始的巨卜扌喿辶畐</h2>
+      <p class="lead">巨卜扌喿辶畐的第一件作品，来自一张被反复修整的桌面。创始人相信，真正耐看的东西往往不喧哗，它需要在时间里被使用、被磨亮，然后慢慢呈现属于自己的光泽。这份朴素的判断，后来成为巨卜扌喿辶畐全部产品线的起点。</p>
+      <div class="grid-3" style="margin-top:1.6rem">
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>克制的美学取向</h3>
+          <p>巨卜扌喿辶畐在造型上坚持做减法：减少装饰线条、减少不必要的颜色，把注意力交还给材质本身。我们更关心一件物品在第五年是否依然顺手，而不是第一眼是否夺目。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>可追溯的材料链</h3>
+          <p>从木材到织物，巨卜扌喿辶畐与固定工坊建立长期协作，记录每一批材料来源与处理方式。稳定的供应链，让产品在不同批次之间保持手感一致，也让修复成为可能。</p>
+        </article>
+        <article class="card">
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>长期陪伴的承诺</h3>
+          <p>巨卜扌喿辶畐为多数品类提供维修与保养指引，鼓励使用者把物品留在身边更久。我们相信，耐用本身就是一种环保，也是最容易被日常实践的可持续。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2.2rem">巨卜扌喿辶畐的成长时间线</h3>
+      <ol class="timeline">
+        <li>
+          <time datetime="2014-04">2014 · 春</time>
+          <p><strong>巨卜扌喿辶畐工坊成立。</strong>三位成员在城郊租下一间带天窗的旧厂房，完成第一批手工样件，并在小型市集上被更多使用者认识。</p>
+        </li>
+        <li>
+          <time datetime="2017-09">2017 · 秋</time>
+          <p><strong>首个完整系列发布。</strong>巨卜扌喿辶畐确立以天然材料为主的产品结构，开始与独立设计师进行季度共创。</p>
+        </li>
+        <li>
+          <time datetime="2021-06">2021 · 夏</time>
+          <p><strong>开放工坊计划启动。</strong>巨卜扌喿辶畐每年开放数次现场体验，让使用者亲手参与打磨与保养环节，理解物品背后的时间成本。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 · 冬</time>
+          <p><strong>迈入第十二年。</strong>巨卜扌喿辶畐发布年度回顾册，收录使用者来信与工坊笔记，继续以稳定节奏推进材料研究与修复服务。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 系列精选 + 搜索筛选 + 点赞收藏 -->
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <h2 id="seriesTitle">系列精选：巨卜扌喿辶畐的日常器物图谱</h2>
+      <p class="lead">以下为巨卜扌喿辶畐当前在售与常设系列。可按类别筛选，也可输入名称快速查找。喜欢的内容可以点赞或收藏，状态会即时记录在当前页面。</p>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索巨卜扌喿辶畐系列名称或关键词" aria-label="搜索系列内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="系列类别筛选">
+          <button class="chip active" data-cat="all" type="button">全部</button>
+          <button class="chip" data-cat="器物" type="button">器物</button>
+          <button class="chip" data-cat="织物" type="button">织物</button>
+          <button class="chip" data-cat="书写" type="button">书写</button>
+          <button class="chip" data-cat="空间" type="button">空间</button>
+        </div>
+      </div>
+      <p class="result-hint" id="resultHint">当前展示全部系列，共 6 项。</p>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card item-card" data-cat="器物" data-name="巨卜扌喿辶畐 原木托盘">
+          <div class="thumb">
+            <span class="badge">常设</span>
+            <img src="https://images.unsplash.com/photo-1610701596007-11502861dcfa?auto=format&fit=crop&w=800&q=70" alt="巨卜扌喿辶畐原木托盘手作器物细节" width="800" height="500" loading="lazy">
+          </div>
+          <div class="item-body">
+            <h3>巨卜扌喿辶畐 原木托盘</h3>
+            <p class="muted">以整块硬木缓慢阴干后手工修边，触感温润，适合作为茶席与桌面收纳的日常底色。</p>
+            <div class="meta"><span>器物 · 木作</span><span>工坊手作</span></div>
+            <div class="item-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">128</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item-card" data-cat="织物" data-name="巨卜扌喿辶畐 手织纹理靠垫">
+          <div class="thumb">
+            <span class="badge">新季</span>
+            <img src="https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=800&q=70" alt="巨卜扌喿辶畐手织纹理靠垫的织物肌理" width="800" height="500" loading="lazy">
+          </div>
+          <div class="item-body">
+            <h3>巨卜扌喿辶畐 手织纹理靠垫</h3>
+            <p class="muted">与小型织造工坊合作，采用低饱和纱线，纹理在光线变化下呈现细腻层次，适合沙发与阅读角。</p>
+            <div class="meta"><span>织物 · 家居</span><span>可拆洗</span></div>
+            <div class="item-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">96</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item-card" data-cat="书写" data-name="巨卜扌喿辶畐 随身笔记册">
+          <div class="thumb">
+            <span class="badge">常用</span>
+            <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=800&q=70" alt="巨卜扌喿辶畐随身笔记册摊开在木桌上的书写页面" width="800" height="500" loading="lazy">
+          </div>
+          <div class="item-body">
+            <h3>巨卜扌喿辶畐 随身笔记册</h3>
+            <p class="muted">为日常速记设计的内页格式，纸张克重适中，钢笔书写不易洇墨，是随身思考的稳定容器。</p>
+            <div class="meta"><span>书写 · 纸品</span><span>可平摊装订</span></div>
+            <div class="item-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">173</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item-card" data-cat="空间" data-name="巨卜扌喿辶畐 低照度台灯">
+          <div class="thumb">
+            <span class="badge">设计款</span>
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=70" alt="巨卜扌喿辶畐低照度台灯在夜间桌面上的暖光" width="800" height="500" loading="lazy">
+          </div>
+          <div class="item-body">
+            <h3>巨卜扌喿辶畐 低照度台灯</h3>
+            <p class="muted">以柔和漫射光替代直射，适合夜晚阅读与独处。金属灯臂可微调角度，长期使用仍保持稳定。</p>
+            <div class="meta"><span>空间 · 照明</span><span>可调光</span></div>
+            <div class="item-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">205</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item-card" data-cat="器物" data-name="巨卜扌喿辶畐 粗陶水杯">
+          <div class="thumb">
+            <span class="badge">手工</span>
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=70" alt="巨卜扌喿辶畐粗陶水杯表面自然釉色纹理" width="800" height="500" loading="lazy">
+          </div>
+          <div class="item-body">
+            <h3>巨卜扌喿辶畐 粗陶水杯</h3>
+            <p class="muted">杯身保留拉坯时的手作痕迹，釉色随窑温略有差异，每一只都是独立个体，握持重心舒适。</p>
+            <div class="meta"><span>器物 · 陶艺</span><span>窑变釉色</span></div>
+            <div class="item-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">142</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card item-card" data-cat="织物" data-name="巨卜扌喿辶畐 亚麻日常围巾">
+          <div class="thumb">
+            <span class="badge">四季</span>
+            <img src="https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=800&q=70" alt="巨卜扌喿辶畐亚麻日常围巾的织纹与垂坠感" width="800" height="500" loading="lazy">
+          </div>
+          <div class="item-body">
+            <h3>巨卜扌喿辶畐 亚麻日常围巾</h3>
+            <p class="muted">轻薄但不失结构，水洗后更柔软。适合通勤与旅行，越使用越贴合个人习惯与身形。</p>
+            <div class="meta"><span>织物 · 配饰</span><span>水洗工艺</span></div>
+            <div class="item-actions">
+              <button class="act like-btn" type="button" aria-pressed="false">♡ 点赞 <span class="like-count">88</span></button>
+              <button class="act save-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的巨卜扌喿辶畐系列，请尝试其他关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <!-- 人物故事 -->
+  <section id="people" aria-labelledby="peopleTitle">
+    <div class="wrap">
+      <h2 id="peopleTitle">人物故事：与巨卜扌喿辶畐同行的创作者</h2>
+      <p class="lead">巨卜扌喿辶畐与不同领域的创作者保持长期对话。他们的实践让品牌理解到，器物不是终点，而是通往具体生活的入口。点击人物卡片可查看更详细的合作侧记。</p>
+      <div class="people" style="margin-top:1.6rem">
+        <article class="card person-card">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=300&q=70" alt="巨卜扌喿辶畐合作陶艺创作者林映的工作肖像" width="300" height="300" loading="lazy">
+          <h3>林映</h3>
+          <p class="role">陶艺创作者 · 器物合作</p>
+          <p class="muted">与巨卜扌喿辶畐共同打磨粗陶系列的釉色与握感，坚持小批量烧制，让每件器物保留个体差异。</p>
+          <button class="act person-btn" type="button" data-name="林映" data-info="林映，独立陶艺创作者，从事拉坯与釉料研究十余年。她与巨卜扌喿辶畐合作完成粗陶水杯系列，主张让器物在日常使用中留下痕迹，而不是被束之高阁。">查看侧记</button>
+        </article>
+        <article class="card person-card">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=70" alt="巨卜扌喿辶畐合作空间设计师陈可的工作肖像" width="300" height="300" loading="lazy">
+          <h3>陈可</h3>
+          <p class="role">空间设计师 · 工坊共创</p>
+          <p class="muted">参与巨卜扌喿辶畐旧工坊改造，用低干预的方式保留建筑原有光线与结构，让工作现场本身成为展示。</p>
+          <button class="act person-btn" type="button" data-name="陈可" data-info="陈可，空间设计师，擅长旧建筑的低干预改造。他为巨卜扌喿辶畐完成工坊天窗与动线设计，强调自然采光与手工制作之间的呼应，认为好的空间应该让人慢下来。">查看侧记</button>
+        </article>
+        <article class="card person-card">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=70" alt="巨卜扌喿辶畐合作织物设计师周岚的工作肖像" width="300" height="300" loading="lazy">
+          <h3>周岚</h3>
+          <p class="role">织物设计师 · 纹理合作</p>
+          <p class="muted">以低饱和纱线构建巨卜扌喿辶畐靠垫系列的层次，关注织物在长期使用后的柔软变化与色彩沉淀。</p>
+          <button class="act person-btn" type="button" data-name="周岚" data-info="周岚，织物设计师，长期研究小批量织造与天然染色。她与巨卜扌喿辶畐合作开发靠垫与围巾系列，主张纹理应该服务于触感，而不是停留在视觉层面。">查看侧记</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <h2 id="newsTitle">动态资讯：巨卜扌喿辶畐近期记录</h2>
+      <div class="grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <div class="meta"><span>2026 · 11 · 24</span><span>工坊记录</span></div>
+          <h3>巨卜扌喿辶畐完成年度材料复核</h3>
+          <p>巨卜扌喿辶畐对常用木材与织物供应批次进行年度复核，记录含水率、密度与后整理方式的变化。复核结果将用于下一季度的打样调整，保证不同批次之间的手感稳定。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span>2026 · 10 · 18</span><span>使用反馈</span></div>
+          <h3>关于笔记册内页的第三次改进</h3>
+          <p>根据使用者反馈，巨卜扌喿辶畐微调了笔记册内页的纸张克重与装订松紧度，改善平摊书写时的回弹问题。新版将在常设系列中逐步替换旧批次，并保留原有编号体系。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span>2026 · 09 · 06</span><span>现场活动</span></div>
+          <h3>秋季工坊开放日顺利结束</h3>
+          <p>本次开放日围绕保养与修复展开，参与者亲手完成了木质托盘的打磨与上油。巨卜扌喿辶畐整理了现场常见问题，后续将以图文形式补充到维护指引中。</p>
+        </article>
+        <article class="card">
+          <div class="meta"><span>2026 · 07 · 29</span><span>设计笔记</span></div>
+          <h3>低照度台灯的光线取舍</h3>
+          <p>巨卜扌喿辶畐照明系列在亮度与柔和度之间反复权衡，最终选择以漫射方式降低直射刺激。设计团队记录了多轮样灯测试，说明为何不做更亮的版本。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 id="faqTitle">常见问答：关于巨卜扌喿辶畐的使用与保养</h2>
+      <div class="faq-list" style="margin-top:1.4rem">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">巨卜扌喿辶畐的产品为什么存在细微差异？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>巨卜扌喿辶畐多数产品涉及手工修整与自然材料，木材纹理、陶器釉色、织物织纹都会因批次与制作条件不同而略有差异。这种差异并非瑕疵，而是材料真实属性的体现。我们在出库前会做基础品质检查，确保功能与结构稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">木质器物日常应该如何保养？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议避免长时间浸泡与暴晒，使用后用干布擦净并置于通风处。每隔一段时间可用食品级木蜡油薄涂一次，静置后擦去多余油脂。巨卜扌喿辶畐随附的维护卡中记录了不同品类的建议周期，可依实际使用频率调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">织物系列可以机洗吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>巨卜扌喿辶畐的靠垫外罩支持温和机洗，建议使用洗衣袋与中性洗涤剂，避免高温烘干。围巾类产品推荐冷水手洗并平铺阴干，以保持织纹与尺寸稳定。具体以每件产品标签标注为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何参与巨卜扌喿辶畐的工坊开放日？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>工坊开放日通常每季度举办一次，名额有限。可关注本页动态资讯板块获取报名时间，或通过页脚的投稿入口留下联系方式。参与者需遵守现场安全指引，部分打磨环节会提供防护用品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">产品出现松动或磨损可以维修吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>巨卜扌喿辶畐为多数品类提供维修评估服务，包括结构加固、局部打磨与配件更换。可将使用情况与照片通过互动入口提交，我们会根据损伤程度给出处理建议。维修周期视工坊排期而定，通常为两至四周。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <h2 id="joinTitle">参与互动：留下你与巨卜扌喿辶畐的片段</h2>
+      <div class="grid-2" style="margin-top:1.2rem">
+        <div class="comment-box">
+          <h3 style="margin-top:0">写下你的使用感受</h3>
+          <label for="commentInput" class="muted" style="font-size:.88rem">分享与巨卜扌喿辶畐相处的细节，我们会定期阅读并整理。</label>
+          <textarea id="commentInput" placeholder="例如：这只粗陶水杯陪我度过了整个冬天……" style="margin-top:.6rem"></textarea>
+          <div class="comment-row">
+            <span class="muted" style="font-size:.82rem" id="commentCount">已收录 3 条留言</span>
+            <button class="btn btn-primary" type="button" id="commentSubmit" style="padding:.5rem 1.2rem;font-size:.9rem">提交留言</button>
+          </div>
+          <ul class="comment-list" id="commentList">
+            <li>木质托盘用了两年，边缘被磨得更圆润，反而更好看了。<span>来自长期使用者 · 许先生</span></li>
+            <li>喜欢巨卜扌喿辶畐的克制，东西不抢眼，但放在桌上很安稳。<span>来自使用反馈 · 郑女士</span></li>
+            <li>靠垫的织物纹理在午后光线下特别明显，是会让人安静下来的细节。<span>来自使用反馈 · 匿名</span></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">更多参与方式</h3>
+          <p class="muted">巨卜扌喿辶畐希望听到来自真实使用场景的声音。你可以投稿使用笔记、报名工坊体验，或把本页分享给同样关注长期主义的朋友。</p>
+          <div style="display:flex;flex-direction:column;gap:.6rem;margin-top:1rem">
+            <button class="btn btn-primary" type="button" id="openSubmit" style="width:100%">投稿入口</button>
+            <button class="btn btn-ghost" type="button" id="copyLink" style="width:100%;border-color:var(--brand-light);color:var(--brand)">复制本页链接</button>
+            <button class="btn btn-ghost" type="button" id="shareBtn" style="width:100%;border-color:var(--brand-light);color:var(--brand)">分享本页</button>
+            <button class="btn btn-ghost" type="button" id="reportBtn" style="width:100%;border-color:#d9b0ad;color:#a44a45">内容反馈</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>巨卜扌喿辶畐</h3>
+        <p>以材料与工艺为起点，把日常器物做成可以长期陪伴的选择。巨卜扌喿辶畐持续记录使用者的真实反馈，让每一次改进都有据可循。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <a href="#origin">品牌起源</a><br>
+        <a href="#series">系列精选</a><br>
+        <a href="#people">人物故事</a><br>
+        <a href="#news">动态资讯</a>
+      </div>
+      <div>
+        <h3>更多内容</h3>
+        <a href="#faq">常见问答</a><br>
+        <a href="#join">参与互动</a><br>
+        <a href="#top">回到顶部</a>
+      </div>
+      <div>
+        <h3>联系与说明</h3>
+        <p>本站为巨卜扌喿辶畐品牌官方展示页，内容围绕品牌历史、系列产品与合作人物展开。页面图片来自公开图库，仅用于氛围示意。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 巨卜扌喿辶畐 品牌官方页面</span>
+      <span>内容更新于 2026 年 12 月 3 日 · 巨卜扌喿辶畐保留页面内容调整权利</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 人物弹窗 -->
+<div class="modal-mask" id="personModal" role="dialog" aria-modal="true" aria-labelledby="personModalTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close="personModal" aria-label="关闭">×</button>
+    <h3 id="personModalTitle">人物侧记</h3>
+    <p id="personModalBody"></p>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitModalTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close="submitModal" aria-label="关闭">×</button>
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <p>请留下你与巨卜扌喿辶畐的故事、照片说明或改进建议。提交后我们会在页面内显示提示，不会上传任何实际信息。</p>
+    <textarea id="submitText" placeholder="简要描述你的投稿内容……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="submitModal" style="border-color:var(--line);color:var(--muted)">取消</button>
+      <button class="btn btn-primary" type="button" id="submitConfirm">确认投稿</button>
+    </div>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportModalTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close="reportModal" aria-label="关闭">×</button>
+    <h3 id="reportModalTitle">内容反馈</h3>
+    <p>若你发现页面信息需要修正，请简要说明问题，我们会记录并在后续版本中处理。</p>
+    <textarea id="reportText" placeholder="请描述需要反馈的问题……"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="reportModal" style="border-color:var(--line);color:var(--muted)">取消</button>
+      <button class="btn btn-primary" type="button" id="reportConfirm">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){ a.classList.remove('active'); });
+          var link = navLinks.filter(function(a){ return a.getAttribute('href') === '#' + en.target.id; })[0];
+          if(link){ link.classList.add('active'); }
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 搜索 + 类别筛选 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .item-card'));
+  var resultHint = document.getElementById('resultHint');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var name = (card.getAttribute('data-name') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all' || cat === currentCat);
+      var qOk = (!q || name.indexOf(q) > -1 || text.indexOf(q) > -1);
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show){ visible++; }
+    });
+    resultHint.textContent = '当前展示 ' + (currentCat === 'all' ? '全部' : currentCat) + ' 系列，共 ' + visible + ' 项' + (q ? '，关键词“' + searchInput.value.trim() + '”' : '') + '。';
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.like-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var num = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? (num + 1) : Math.max(num - 1, 0);
+      btn.firstChild.nodeValue = liked ? '♥ 已赞 ' : '♡ 点赞 ';
+      showToast(liked ? '已记录你的点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.save-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入当前页面收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  Array.prototype.forEach.call(document.querySelectorAll('.faq-item'), function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 人物弹窗 */
+  var personModal = document.getElementById('personModal');
+  var personBody = document.getElementById('personModalBody');
+  var personTitle = document.getElementById('personModalTitle');
+  Array.prototype.forEach.call(document.querySelectorAll('.person-btn'), function(btn){
+    btn.addEventListener('click', function(){
+      personTitle.textContent = btn.getAttribute('data-name') + ' · 合作侧记';
+      personBody.textContent = btn.getAttribute('data-info');
+      personModal.classList.add('show');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var submitModal = document.getElementById('submitModal');
+  document.getElementById('openSubmit').addEventListener('click', function(){
+    submitModal.classList.add('show');
+  });
+  document.getElementById('submitConfirm').addEventListener('click', function(){
+    var val = document.getElementById('submitText').value.trim();
+    if(val.length < 4){
+      showToast('请至少填写 4 个字再提交');
+      return;
+    }
+    document.getElementById('submitText').value = '';
+    submitModal.classList.remove('show');
+    showToast('投稿已记录，感谢你的分享');
+  });
+
+  /* 反馈弹窗 */
+  var reportModal = document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    reportModal.classList.add('show');
+  });
+  document.getElementById('reportConfirm').addEventListener('click', function(){
+    var val = document.getElementById('reportText').value.trim();
+    if(val.length < 4){
+      showToast('请简要说明反馈内容');
+      return;
+    }
+    document.getElementById('reportText').value = '';
+    reportModal.classList.remove('show');
+    showToast('反馈已提交，我们会尽快查看');
+  });
+
+  /* 弹窗关闭 */
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close]'), function(btn){
+    btn.addEventListener('click', function(){
+      document.getElementById(btn.getAttribute('data-close')).classList.remove('show');
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.modal-mask'), function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask){ mask.classList.remove('show'); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      Array.prototype.forEach.call(document.querySelectorAll('.modal-mask.show'), function(m){
+        m.classList.remove('show');
+      });
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      var btn = document.getElementById('copyLink');
+      btn.textContent = '链接已复制 ✓';
+      showToast('本页链接已复制到剪贴板');
+      setTimeout(function(){ btn.textContent = '复制本页链接'; }, 2400);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.setAttribute('readonly','');
+      ta.style.position = 'absolute';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var btn = document.getElementById('shareBtn');
+    var data = {
+      title: document.title,
+      text: '巨卜扌喿辶畐品牌官方页面',
+      url: window.location.href
+    };
+    if(navigator.share){
+      navigator.share(data).then(function(){
+        showToast('已唤起系统分享');
+      }).catch(function(){});
+    } else {
+      btn.textContent = '可复制到社交平台 ✓';
+      showToast('当前浏览器不支持系统分享，可复制链接后分享');
+      setTimeout(function(){ btn.textContent = '分享本页'; }, 2400);
+    }
+  });
+
+  /* 评论 */
+  var commentInput = document.getElementById('commentInput');
+  var commentList = document.getElementById('commentList');
+  var commentCount = document.getElementById('commentCount');
+  var baseCount = 3;
+  document.getElementById('commentSubmit').addEventListener('click', function(){
+    var val = commentInput.value.trim();
+    if(val.length < 2){
+      showToast('请先写下你的感受');
+      commentInput.focus();
+      return;
+    }
+    var li = document.createElement('li');
+    li.textContent = val;
+    var span = document.createElement('span');
+    span.textContent = '来自本页访客 · 刚刚提交';
+    li.appendChild(span);
+    commentList.insertBefore(li, commentList.firstChild);
+    baseCount++;
+    commentCount.textContent = '已收录 ' + baseCount + ' 条留言';
+    commentInput.value = '';
+    showToast('留言已显示在列表中');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 初始执行一次筛选，保证提示文案一致 */
+  applyFilter();
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Brand",
+      "name": "巨卜扌喿辶畐",
+      "description": "巨卜扌喿辶畐是以天然材料与长期主义为核心的日常器物品牌，涵盖器物、织物、书写与空间系列。",
+      "foundingDate": "2014",
+      "slogan": "把日常的微小选择，做成可持续的生活表达"
+    },
+    {
+      "@type": "WebSite",
+      "name": "巨卜扌喿辶畐品牌官方网站",
+      "alternateName": "巨卜扌喿辶畐",
+      "inLanguage": "zh-CN",
+      "url": "https://www.example.com/jubuqicaozufu",
+      "description": "巨卜扌喿辶畐品牌官方网站，介绍品牌起源、产品系列、合作人物与近期动态。",
+      "publisher": {
+        "@type": "Organization",
+        "name": "巨卜扌喿辶畐"
+      }
+    }
+  ]
+}
+</script>
+
+</body>
+  </html>
